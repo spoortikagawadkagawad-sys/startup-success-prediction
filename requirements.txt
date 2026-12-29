@@ -7,4 +7,4 @@ fastapi
 uvicorn[standard]
 streamlit
 requests
-.Csv
+.csv
